@@ -10,4 +10,4 @@ You can also enrich the list of dictionaries by editing the line
 
 `dicts="en_US $local_lang"`    
 
-in the ([PKGBUILD](https://github.com/slowphil/mingw-w64-texmacs/blob/master/PKGBUILD)) file.
+in the [PKGBUILD](https://github.com/slowphil/mingw-w64-texmacs/blob/master/PKGBUILD) file.
