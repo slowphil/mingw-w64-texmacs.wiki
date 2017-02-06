@@ -2,7 +2,7 @@ in the [Release](https://github.com/slowphil/texmacs-win-builder/releases) pages
 # Enriched **TeXmacs for Windows** packages  
 with
 ## A spell checker
-The windows version of the spell checker used by TeXmacs is not easy to find and it must also be installed properly for TeXmacs to find it. Here, this is already done for your convenience. The spell checker also comes with a US-English and French dictionaries already installed.
+If you are looking for an elusive windows version of either Aspell or Hunspell, the spell checkers used by TeXmacs, you are in luck! Here, we bundle Hunspell correctly configured to work with TeXmacs, for your convenience. The spell checker also comes with US-English and French dictionaries already installed.
 ##  A built-in updater tool
 Although Miguel de Benito Delgado implemented all the necessary code in TeXmacs by the end of 2013, it is actually not yet used in the official Windows version. Here I take advantage of Miguel's work to keep you informed whenever I make a new release (and you have the freedom of updating or not).
 ## Unicode filename capability
