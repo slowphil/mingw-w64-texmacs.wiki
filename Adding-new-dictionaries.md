@@ -4,7 +4,7 @@ The program comes with English (en_US) and French (fr_FR) spell-checking diction
 
 [Github sources for LibreOffice dictionaries](https://github.com/LibreOffice/dictionaries)
 
-If you want to make and distribute a version with other dictionaries (and in particular that corresponding to your Locale) it is really easy : just run the [fully automated build environment](https://github.com/slowphil/texmacs-win-builder) ([direct download](https://github.com/slowphil/texmacs-win-builder/releases/download/v0.9/texmacs-win-sdk-installer-0.91.7z.exe))
+If you want to make and distribute a version with other dictionaries (and in particular that corresponding to your Locale) it is really easy : just run the [fully automated build environment](https://github.com/slowphil/texmacs-win-builder) ([direct download](https://github.com/slowphil/texmacs-win-builder/releases/download/0.91/texmacs-win-sdk-installer-0.91.7z.exe))
 
 You can also enrich the list of dictionaries by editing the line    
 
