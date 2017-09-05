@@ -11,4 +11,4 @@ The official TeXmacs for windows is restricted to use "Windows code pages" encod
 In this version of TeXmacs for Windows, I bundle pdftocairo which enables exporting fragments of TeXmacs documents to many graphical formats, including, in particular, svg. This enables to use TeXmacs as an "equation editor" from within Inkscape, which is very handy when making, for instance, a scientific poster. See Edit->Preferences->Convert->Image and the associated help page. Try it!
 
 ### More:
-Although it is not bundled in the package, I advertise here my [Zotexmacs extension] (https://github.com/slowphil/zotexmacs) (also [at Mozilla](https://addons.mozilla.org/fr/firefox/addon/zotexmacs/)) which makes it super easy to use the [Zotero](https://www.zotero.org) bibliographic database tool with TeXmacs.
+Although it is not bundled in the package, I advertise here my [Zotexmacs extension](https://github.com/slowphil/zotexmacs) (also [at Mozilla](https://addons.mozilla.org/fr/firefox/addon/zotexmacs/)) which makes it super easy to use the [Zotero](https://www.zotero.org) bibliographic database tool with TeXmacs.
