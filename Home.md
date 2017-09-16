@@ -10,7 +10,7 @@ The official TeXmacs for windows is restricted to use "Windows code pages" encod
 ## using TeXmacs as an Equation Editor
 In this version of TeXmacs for Windows, I bundle pdftocairo which enables exporting fragments of TeXmacs documents to many graphical formats, including, in particular, svg.
 
-This enables to use TeXmacs as a fully graphical "equation editor" from within **Inkscape**, or **Libreoffice** ([with this LO plugin](https://github.com/slowphil/SVG_and_TeXmacs_for_LibreOffice)) which is very handy when making, for instance, a scientific poster or a presentation (contrarily to commonly used alternatives, _no knowledge of Latex is needed_).
+This enables to use TeXmacs as a fully graphical "equation editor" from within **Inkscape**, or **Libreoffice** ([with this LO extension](https://github.com/slowphil/SVG_and_TeXmacs_for_LibreOffice)) which is very handy when making, for instance, a scientific poster or a presentation (contrarily to commonly used alternatives, _no knowledge of Latex is needed_).
 
 See Edit->Preferences->Convert->Image and the associated help page. Try it!
 
