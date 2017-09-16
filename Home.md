@@ -8,7 +8,9 @@ Although Miguel de Benito Delgado implemented all the necessary code in TeXmacs 
 ## Unicode filename capability
 The official TeXmacs for windows is restricted to use "Windows code pages" encodings for filenames (in contrast of TeXmacs versions for Linux and MacOs which use Unicode, encoded as UTF-8). This may cause some compatibility problems when moving a file between platforms, and even between different "code pages" on Windows. In this version of TeXmacs for Windows, filename are now in proper unicode and you can, for instance, use a filename which contains Chinese characters wherever you live. If I get no negative feedback, I intend to incorporate this change in the main codebase.
 ## using TeXmacs as an Equation Editor
-In this version of TeXmacs for Windows, I bundle pdftocairo which enables exporting fragments of TeXmacs documents to many graphical formats, including, in particular, svg. This enables to use TeXmacs as an "equation editor" from within Inkscape, which is very handy when making, for instance, a scientific poster. See Edit->Preferences->Convert->Image and the associated help page. Try it!
+In this version of TeXmacs for Windows, I bundle pdftocairo which enables exporting fragments of TeXmacs documents to many graphical formats, including, in particular, svg.
+This enables to use TeXmacs as a fully graphical "equation editor" from within **Inkscape**, or **Libreoffice** ([with this LO plugin](https://github.com/slowphil/SVG_and_TeXmacs_for_LibreOffice)) which is very handy when making, for instance, a scientific poster or a presentation (contrarily to commonly used alternatives, _no knowledge of Latex is needed_).
+See Edit->Preferences->Convert->Image and the associated help page. Try it!
 
 ### More:
 Although it is not bundled in the package, I advertise here my [Zotexmacs extension](https://github.com/slowphil/zotexmacs) (also [at Mozilla](https://addons.mozilla.org/fr/firefox/addon/zotexmacs/)) which makes it super easy to use the [Zotero](https://www.zotero.org) bibliographic database tool with TeXmacs.
