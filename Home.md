@@ -10,7 +10,9 @@ The official TeXmacs for windows is presently restricted to use "Windows code pa
 ## using TeXmacs as an Equation Editor
 Together with this version of TeXmacs for Windows, I bundle pdftocairo which enables exporting fragments of TeXmacs documents to many graphical formats, including, in particular, svg.
 
-I also added a TeXmacs plugin which enables using TeXmacs as a fully graphical "equation editor" from within **Inkscape**, or **Libreoffice** ([with this LO extension](https://github.com/slowphil/SVG_and_TeXmacs_for_LibreOffice)) which is very handy when making, for instance, a scientific poster or a presentation. Inside Inkscape of LO documents, such equation objects are perfectly scalable vector graphics which are re-editable at a click. This way, you may obtain beautifully typeset equations _without ever typing any LaTeX code_!
+I also added a TeXmacs plugin which enables using TeXmacs as a fully graphical "equation editor" from within **Inkscape** and **LibreOffice** ([with this LO extension](https://github.com/slowphil/SVG_and_TeXmacs_for_LibreOffice))
+
+Inside Inkscape or LibreOffice documents, such equation objects are beautifully typeset perfect vector graphics which are re-editable at will in TeXmacs. The whole equation creation and modification process is fast and intuitive (fully What-You-See-Is-What-You-Get, _no LaTeX coding required_!); it is extremely efficient when one makes, for instance, a scientific poster or a presentation.
 
 See Edit->Preferences->Convert->Image and the associated help page. Try it!
 
