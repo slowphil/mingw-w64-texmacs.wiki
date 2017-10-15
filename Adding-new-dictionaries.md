@@ -6,8 +6,13 @@ The program comes with English (en_US) and French (fr_FR) spell-checking diction
 
 If you want to make and distribute a version with other dictionaries (and in particular that corresponding to your Locale) it is really easy : just run the [fully automated build environment](https://github.com/slowphil/texmacs-win-builder) ([direct download](https://github.com/slowphil/texmacs-win-builder/releases/download/0.91/texmacs-win-sdk-installer-0.91.7z.exe))
 
-You can also enrich the list of dictionaries by editing the line    
+You can also enrich the list of dictionaries by editing the line
 
-`dicts="en_US $local_lang"`    
+`dicts="en_US"`
 
-in the [PKGBUILD](https://github.com/slowphil/mingw-w64-texmacs/blob/master/PKGBUILD) file.
+in the [PKGBUILD](https://github.com/slowphil/mingw-w64-texmacs/blob/master/PKGBUILD) file. You can for instance change it to:
+
+`dicts="en_US de_DE es_AR"`
+
+to add German and Argentinian spanish dictionnaries.
+
