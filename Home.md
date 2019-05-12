@@ -15,4 +15,4 @@ Inside Inkscape or LibreOffice documents, such equation objects are beautifully 
 See Edit->Preferences->Convert->Image and the associated help page. Try it!
 
 ### More:
-Although it is not bundled in the package, I advertise here my [Zotexmacs extension](https://github.com/slowphil/zotexmacs) (also [at Mozilla](https://addons.mozilla.org/fr/firefox/addon/zotexmacs/)) which makes it super easy to use the [Zotero](https://www.zotero.org) bibliographic database tool with TeXmacs.
+Although it is not bundled in the package, I advertise here my [Zotexmacs extension](https://github.com/slowphil/zotexmacs) which makes it super easy to use the [Zotero](https://www.zotero.org) bibliographic database tool with TeXmacs.
