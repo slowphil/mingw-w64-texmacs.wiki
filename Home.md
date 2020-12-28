@@ -2,7 +2,13 @@ in the [Release](https://github.com/slowphil/texmacs-win-builder/releases) pages
 # Enriched **TeXmacs for Windows** packages  
 with
 ## A spell checker
-If you are looking for an elusive windows version of either Aspell or Hunspell, the spell checkers used by TeXmacs, you are in luck! Here, we bundle Hunspell correctly configured to work with TeXmacs, for your convenience. The spell checker also comes with US-English and French dictionaries already installed.
+Starting with version 1.99.16 (Nov. 2020) the official version bundles Aspell with many dictionaries for European languages, but at the expense of a ~twice larger package. All available dictionaries are [here](http://ftp.igh.cnrs.fr/pub/gnu/aspell/dict/0index.html). A comparison of Aspell and Hunspell for English spelling can be found [here](https://battlepenguin.com/tech/aspell-and-hunspell-a-tale-of-two-spell-checkers/).
+
+Instead, here, we bundle Hunspell (the spell checker used by Mozilla and LibreOffice) which has more recent dictionaries. The released installer also comes with US-English and French dictionaries already installed. You can manually add dictionaries for other languages in the folder TeXmacs\share\hunspell. You can grab such dictionaries at several places :
+
+[The Lyx repository](http://www.lyx.org/trac/browser/lyxsvn/dictionaries/trunk/dicts/) (a bit old)
+[Github sources for LibreOffice dictionaries](https://github.com/LibreOffice/dictionaries)
+ 
 ##  A built-in updater tool
 Although Miguel de Benito Delgado implemented all the necessary code in TeXmacs by the end of 2013, it is actually not yet used in the official Windows version. Here I take advantage of Miguel's work to keep you informed whenever I make a new release (and you have the freedom of updating or not).
 ## using TeXmacs as an Equation Editor
