@@ -20,7 +20,7 @@ I also added a TeXmacs plugin which enables using TeXmacs as a fully graphical "
 
 Inside Inkscape or LibreOffice documents, such equation objects are beautifully typeset perfect vector graphics which are re-editable at will in TeXmacs. The whole equation creation and modification process is fast and intuitive (fully What-You-See-Is-What-You-Get, _no LaTeX coding required_!); it is extremely efficient when one makes, for instance, a scientific poster or a presentation.
 
-See Edit->Preferences->Convert->Image and the associated help page. Try it!
+See Edit->Preferences->Plugins->Equation Editor and the associated help page. Try it!
 
 
 
